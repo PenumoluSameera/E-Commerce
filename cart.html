@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart</title>
+  <link rel="stylesheet" href="wishlist.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Fashion Club</div>
+    <ul class="nav-items">
+            <li><a href="first.html#home">Home</a></li>
+       <li><a href="first.html#about">About</a></li>
+       <li><a href="first.html#products">Products</a></li>
+      <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+       <li><a href="first.html#home">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="products">
+    <h2>Your Cart 🛒</h2>
+    <div id="cart-container" class="product-container"></div>
+  </section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      displayProducts("cart");
+    });
+
+    function displayProducts(key) {
+      const container = document.getElementById("cart-container");
+      const items = JSON.parse(sessionStorage.getItem(key)) || [];
+
+      if (!items.length) {
+        container.innerHTML = "<p>No products in cart.</p>";
+        return;
+      }
+
+      container.innerHTML = items.map((p, index) => `
+        <div class="product-card" data-id="${p.id}">
+          <img src="${p.image}" alt="${p.title}">
+          <h3>${p.title}</h3>
+          <p class="price">${p.price}</p>
+          <button class="remove-btn" data-index="${index}">Remove</button>
+        </div>
+      `).join('');
+
+      container.querySelectorAll(".remove-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          items.splice(btn.dataset.index, 1);
+          sessionStorage.setItem(key, JSON.stringify(items));
+          displayProducts(key);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

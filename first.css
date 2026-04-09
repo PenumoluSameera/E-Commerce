@@ -1,0 +1,313 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.navbar .nav-items {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar .nav-items li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar .nav-items li a:hover {
+  color: #ff0077;
+}
+
+/* Hero Section */
+.hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Background Video Fixed */
+.background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(60%);
+}
+
+/* Hero Box */
+.hero-box {
+  background: rgba(255,255,255,0.1);
+  padding: 40px 60px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  color: white;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.hero-box h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  animation: slideDown 1.5s ease-in-out;
+}
+
+.hero-box p {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  animation: fadeUp 2s ease-in-out;
+}
+
+.hero-box button {
+  padding: 14px 40px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff0077, #ff55a5);
+  color: white;
+  transition: 0.4s;
+}
+
+.hero-box button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff55a5, #ff0077);
+}
+
+/* Products Section */
+.products {
+  padding: 100px 50px 50px 50px;
+  text-align: center;
+  background: rgba(255,255,255,0.05);
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.product-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product-card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  color: white;
+  width: 260px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.product-card h3{
+  font-size: 20px;
+  margin-top: -10px;
+  padding: 10px;
+  cursor: pointer;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.price-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* space between price and discount */
+  margin-bottom: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.discount {
+  background:red;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+.discount:hover{
+  color: black;
+}
+.product-card .desc {
+  font-size: 0.94rem;
+  color: #f1f1f1;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.btn-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.btn-link {
+  display: inline-block;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight:400;
+  font-size: 1rem;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Wishlist button style */
+.wishlist {
+    background: rgba(255, 255, 255, 0.1); 
+}
+
+.wishlist:hover {
+    background: rgba(255, 255, 255, 0.1); 
+  color:black;
+}
+
+/* Cart button style */
+.cart {
+  background: rgba(255, 255, 255, 0.1); 
+}
+
+.cart:hover {
+    background: rgba(255, 255, 255, 0.1); 
+  color: black;
+}
+
+
+/* About Section */
+.about {
+  padding: 100px 50px;
+  text-align: center;
+  color: white;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+
+  margin: auto;
+  font-size: 1.2rem;
+}
+
+/* Contact Section */
+.contact {
+  padding: 100px 50px;
+  text-align: center;
+  color: white;
+  background: rgba(0,0,0,0.5);
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+  gap: 15px;
+}
+
+.contact form input,
+.contact form textarea {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+.contact form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: rgb(85, 85, 207);
+  color: white;
+  transition: 0.3s;
+}
+
+.contact form button:hover {
+  background:rgb(2, 2, 54);
+}
+
+.contact-info {
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+

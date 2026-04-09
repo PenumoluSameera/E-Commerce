@@ -1,0 +1,133 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+body{
+    background-color: #333;
+}
+
+/* Navbar Styling */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: rgba(19, 16, 16, 0.5);
+  color: white;
+  z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.navbar .nav-items {
+  list-style: none;
+  display: flex;
+  gap:25px;
+}
+
+.navbar .nav-items a {
+  text-decoration: none;
+  color: #eee7e7;
+  font-weight: 500;
+  transition: color 0.3s;
+  font-size: 18px;
+}
+
+.navbar .nav-items a:hover {
+  color: #e91e63;
+}
+
+/* Wishlist Section */
+.products {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+  margin-top: 75px;
+}
+
+.products h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #e91e63;
+  margin-bottom: 2rem;
+}
+
+/* Product Container */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Individual Product Card */
+.product-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.product-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.product-card .price {
+  font-weight: bold;
+  color: #e91e63;
+ margin-top: -25px;
+}
+.product-card .desc {
+  font-size: 0.94rem;
+  color: #f1f1f1;
+  line-height: 1.4;
+  cursor: pointer;
+}
+/* Remove Button */
+.product-card button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #e91e63;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+   margin-top: -40px;
+  transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #d81b60;
+}
+
+/* Empty Wishlist Message */
+.product-container p {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+  grid-column: 1 / -1;
+  padding: 2rem 0;
+}
